@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jothiswaran S — Java Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@300;400;500;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Loading Screen -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">JS</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <p class="loader-text">Initializing Portfolio...</p>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-bracket">&lt;</span>JS<span class="logo-bracket">/&gt;</span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#experience" class="nav-link">Experience</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i class="fas fa-moon" id="themeIcon"></i>
+      </button>
+      <a href="Jothiswaran Resume.pdf" download class="btn-hire">
+        <span>Resume</span><i class="fas fa-download"></i>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <canvas class="hero-canvas" id="heroCanvas"></canvas>
+    <div class="floating-icons">
+      <div class="fi fi-java"><i class="fab fa-java"></i></div>
+      <div class="fi fi-html"><i class="fab fa-html5"></i></div>
+      <div class="fi fi-css"><i class="fab fa-css3-alt"></i></div>
+      <div class="fi fi-git"><i class="fab fa-git-alt"></i></div>
+      <div class="fi fi-db"><i class="fas fa-database"></i></div>
+      <div class="fi fi-code"><i class="fas fa-code"></i></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-tag">
+        <span class="tag-dot"></span>
+        <span>Available for Opportunities</span>
+      </div>
+      <h1 class="hero-name">
+        <span class="name-line">Jothiswaran</span>
+        
+      </h1>
+      <div class="hero-role">
+        <span class="role-prefix">I'm a </span>
+        <span class="typed-text" id="typedText"></span>
+        <span class="typed-cursor">|</span>
+      </div>
+      <p class="hero-bio">
+        Passionate Java Full Stack Developer crafting robust, scalable applications. 
+        I bridge backend logic with elegant frontends — turning complex problems into clean, deployable solutions.
+      </p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn-primary">
+          <span>View Projects</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="resume.pdf" download class="btn-secondary">
+          <i class="fas fa-file-arrow-down"></i>
+          <span>Download Resume</span>
+        </a>
+        <a href="#contact" class="btn-ghost">
+          <span>Contact Me</span>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num" data-target="2">0</span><span class="stat-unit">+</span>
+          <span class="stat-label">Years Learning</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="6">0</span><span class="stat-unit">+</span>
+          <span class="stat-label">Projects Built</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="5">0</span><span class="stat-unit">+</span>
+          <span class="stat-label">Certifications</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">// 01. about_me</span>
+        <h2 class="section-title">Who I Am</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-image-wrap" data-aos="fade-right">
+          <div class="about-img-container">
+
+            <div class="about-img-placeholder">
+                
+              <img src="MY.jpeg" alt="Jothis Profile" class="about-profile-img">
+              <div class="avatar-ring"></div>
+             
+              <div class="avatar-ring ring-2"></div>
+               
+            </div>
+            <div class="about-img-glow"></div>
+          </div>
+          <div class="about-socials">
+            <a href="www.linkedin.com/in/jothis" target="_blank" class="social-chip">
+              <i class="fab fa-linkedin"></i> LinkedIn
+            </a>
+            <a href="https://github.com/Jothiswaran-2003" target="_blank" class="social-chip">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+          </div>
+        </div>
+        <div class="about-content" data-aos="fade-left">
+          <div class="about-badge">
+            <i class="fas fa-map-marker-alt"></i> Chennai, Tamil Nadu, India
+          </div>
+          <h3 class="about-heading">Turning Code Into <span class="highlight">Real Products</span></h3>
+          <p class="about-text">
+            I'm a Computer Science Engineer from <strong>M.A.M College of Engineering and Technology, Trichy</strong> 
+            with a strong foundation in Java Full Stack Development. Currently deep-diving into Spring Boot, 
+            JDBC, and database-driven application architecture.
+          </p>
+          <p class="about-text">
+            I've worked as a <strong>Java Full Stack Intern at Soft Logic Systems</strong> where I built 
+            production-ready web apps, and previously interned at <strong>LiveStream Technology</strong>. 
+            My projects have been recognized at IIT Research Park Chennai and awarded at Niral Thiruvizha.
+          </p>
+          <p class="about-text">
+            I believe great software is about writing clean, maintainable code that genuinely solves problems. 
+            I'm driven by curiosity, continuous learning, and building things that matter.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <i class="fas fa-graduation-cap"></i>
+              <span>BE in CSE — CGPA 7.85</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-certificate"></i>
+              <span>IBM Certified — Java Full Stack</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-trophy"></i>
+              <span>IIT Research Park Finalist</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-award"></i>
+              <span>Niral Thiruvizha Award — ₹10,000</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">// 02. tech_stack</span>
+        <h2 class="section-title">Skills & Tools</h2>
+      </div>
+      <div class="skills-filter" data-aos="fade-up">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="frontend">Frontend</button>
+        <button class="filter-btn" data-filter="backend">Backend</button>
+        <button class="filter-btn" data-filter="database">Database</button>
+        <button class="filter-btn" data-filter="tools">Tools</button>
+      </div>
+      <div class="skills-grid" id="skillsGrid">
+        <div class="skill-card" data-category="frontend" data-aos="zoom-in" data-aos-delay="0">
+          <div class="skill-icon html"><i class="fab fa-html5"></i></div>
+          <span class="skill-name">HTML5</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          <span class="skill-level">Advanced</span>
+        </div>
+        <div class="skill-card" data-category="frontend" data-aos="zoom-in" data-aos-delay="60">
+          <div class="skill-icon css"><i class="fab fa-css3-alt"></i></div>
+          <span class="skill-name">CSS3</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          <span class="skill-level">Advanced</span>
+        </div>
+        <div class="skill-card" data-category="frontend" data-aos="zoom-in" data-aos-delay="120">
+          <div class="skill-icon js"><i class="fab fa-js-square"></i></div>
+          <span class="skill-name">JavaScript</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+          <span class="skill-level">Intermediate</span>
+        </div>
+        <div class="skill-card" data-category="backend" data-aos="zoom-in" data-aos-delay="0">
+          <div class="skill-icon java"><i class="fab fa-java"></i></div>
+          <span class="skill-name">Java</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+          <span class="skill-level">Advanced</span>
+        </div>
+        <div class="skill-card" data-category="backend" data-aos="zoom-in" data-aos-delay="60">
+          <div class="skill-icon spring"><i class="fas fa-leaf"></i></div>
+          <span class="skill-name">Spring Boot</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+          <span class="skill-level">Intermediate</span>
+        </div>
+        <div class="skill-card" data-category="backend" data-aos="zoom-in" data-aos-delay="120">
+          <div class="skill-icon jdbc"><i class="fas fa-plug"></i></div>
+          <span class="skill-name">JDBC</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          <span class="skill-level">Intermediate</span>
+        </div>
+        <div class="skill-card" data-category="database" data-aos="zoom-in" data-aos-delay="0">
+          <div class="skill-icon sql"><i class="fas fa-database"></i></div>
+          <span class="skill-name">SQL</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+          <span class="skill-level">Advanced</span>
+        </div>
+        <div class="skill-card" data-category="database" data-aos="zoom-in" data-aos-delay="60">
+          <div class="skill-icon mysql"><i class="fas fa-server"></i></div>
+          <span class="skill-name">MySQL</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          <span class="skill-level">Intermediate</span>
+        </div>
+        <div class="skill-card" data-category="tools" data-aos="zoom-in" data-aos-delay="0">
+          <div class="skill-icon git"><i class="fab fa-git-alt"></i></div>
+          <span class="skill-name">Git & GitHub</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+          <span class="skill-level">Intermediate</span>
+        </div>
+        <div class="skill-card" data-category="tools" data-aos="zoom-in" data-aos-delay="60">
+          <div class="skill-icon vscode"><i class="fas fa-code"></i></div>
+          <span class="skill-name">VS Code</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          <span class="skill-level">Expert</span>
+        </div>
+        <div class="skill-card" data-category="tools" data-aos="zoom-in" data-aos-delay="120">
+          <div class="skill-icon eclipse"><i class="fas fa-moon"></i></div>
+          <span class="skill-name">Eclipse IDE</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          <span class="skill-level">Advanced</span>
+        </div>
+        <div class="skill-card" data-category="backend" data-aos="zoom-in" data-aos-delay="180">
+          <div class="skill-icon php"><i class="fab fa-php"></i></div>
+          <span class="skill-name">PHP</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+          <span class="skill-level">Intermediate</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <!-- Projects Section -->
+<section class="section projects" id="projects">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">// 03. projects</span>
+      <h2 class="section-title">What I've Built</h2>
+    </div>
+    <div class="project-filter" data-aos="fade-up">
+      <button class="filter-btn active" data-pfilter="all">All Projects</button>
+      <button class="filter-btn" data-pfilter="java">Java</button>
+      <button class="filter-btn" data-pfilter="web">Web</button>
+      <button class="filter-btn" data-pfilter="fullstack">Full Stack</button>
+    </div>
+    <div class="projects-grid" id="projectsGrid">
+
+      <!-- Project 1: Turf Reservation System -->
+      <div class="project-card featured" data-ptag="java" data-aos="fade-up" data-aos-delay="0">
+        <div class="project-card-glow"></div>
+        <div class="featured-badge">Featured</div>
+        <div class="project-header">
+          <div class="project-icon"><i class="fas fa-futbol"></i></div>
+          <div class="project-links">
+            <a href="https://github.com/Jothiswaran-Github" target="_blank" class="proj-link github" title="View on GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+          </div>
+        </div>
+        <h3 class="project-title">Turf Reservation System</h3>
+        <p class="project-desc">
+          A console-based turf booking application built with Core Java and JDBC. 
+          Implements full CRUD operations connected to MySQL using SQL queries and 
+          PreparedStatements. Follows DAO pattern with exception handling and input 
+          validation for clean, maintainable code structure.
+        </p>
+        <div class="project-tags">
+          <span class="tag">Java</span>
+          <span class="tag">JDBC</span>
+          <span class="tag">MySQL</span>
+          <span class="tag">DAO</span>
+        </div>
+        <div class="project-card-footer">
+          <span class="project-type">Console App — Dec 2025</span>
+          <a href="https://github.com/Jothiswaran-2003/Turf-Reservation.git" target="_blank" class="btn-proj-github">
+            <i class="fab fa-github"></i> View Code
+          </a>
+        </div>
+      </div>
+
+      <!-- Project 2: IgniteIQ Learning Platform -->
+      <div class="project-card featured" data-ptag="fullstack" data-aos="fade-up" data-aos-delay="150">
+        <div class="project-card-glow"></div>
+        <div class="featured-badge">Featured</div>
+        <div class="project-header">
+          <div class="project-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="project-links">
+            <a href="https://github.com/Jothiswaran-Github" target="_blank" class="proj-link github" title="View on GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+          </div>
+        </div>
+        <h3 class="project-title">IgniteIQ Learning Platform</h3>
+        <p class="project-desc">
+          A full-stack course registration platform with a user-friendly interface and 
+          secure authentication system. Integrated email confirmation and real-time 
+          enrollment tracking using PHP and MySQL with seamless front-end/back-end 
+          connectivity.
+        </p>
+        <div class="project-tags">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">PHP</span>
+          <span class="tag">MySQL</span>
+        </div>
+        <div class="project-card-footer">
+          <span class="project-type">Full Stack — Apr 2025</span>
+          <a href="https://github.com/Jothiswaran-2003/IgniteIQ.git" target="_blank" class="btn-proj-github">
+            <i class="fab fa-github"></i> View Code
+          </a>
+        </div>
+      </div>
+
+      <!-- Project 3: F2C Smart Platform -->
+      <div class="project-card" data-ptag="web" data-aos="fade-up" data-aos-delay="300">
+        <div class="project-card-glow"></div>
+        <div class="project-header">
+          <div class="project-icon"><i class="fas fa-leaf"></i></div>
+          <div class="project-links">
+            <a href="https://github.com/Jothiswaran-Github" target="_blank" class="proj-link github" title="View on GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+          </div>
+        </div>
+        <h3 class="project-title">F2C Smart Platform</h3>
+        <p class="project-desc">
+          A farmer-to-consumer digital platform that bridges the gap between local 
+          farmers and end consumers. Selected at Niral Thiruvizha and awarded ₹10,000 
+          in recognition of its real-world impact. Built with modern web technologies 
+          for seamless user experience.
+        </p>
+        <div class="project-tags">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">PHP</span>
+        </div>
+        <div class="project-card-footer">
+          <span class="project-type">Web App — 🏆 Award ₹10,000</span>
+          <a href="https://github.com/Jothiswaran-Github" target="_blank" class="btn-proj-github">
+            <i class="fab fa-github"></i> View Code
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- Experience / Timeline Section -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">// 04. experience &amp; education</span>
+        <h2 class="section-title">My Journey</h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item left" data-aos="fade-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <span class="timeline-type internship">Internship</span>
+              <span class="timeline-date">Mar 2025 – Sep 2025</span>
+            </div>
+            <h3>Java Full Stack Developer Intern</h3>
+            <h4>Soft Logic Systems</h4>
+            <ul>
+              <li>Built full-stack web apps using HTML, CSS, JavaScript, and Spring Boot</li>
+              <li>Handled database management, deployment strategies, and version control</li>
+              <li>Contributed to production-ready application development lifecycle</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Java</span><span>Spring Boot</span><span>MySQL</span><span>Git</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item right" data-aos="fade-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <span class="timeline-type internship">Internship</span>
+              <span class="timeline-date">Jul 2024 – Aug 2024</span>
+            </div>
+            <h3>Web Development Intern</h3>
+            <h4>LiveStream Technology</h4>
+            <ul>
+              <li>Built full-stack web apps using HTML, CSS, JavaScript, PHP, and MySQL</li>
+              <li>Developed interactive pages with smooth front-end/back-end connectivity</li>
+              <li>Managed UI design, backend logic, and database integration</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>HTML</span><span>PHP</span><span>MySQL</span><span>CSS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item left" data-aos="fade-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <span class="timeline-type education">Education</span>
+              <span class="timeline-date">2021 – 2025</span>
+            </div>
+            <h3>Bachelor of Engineering — CSE</h3>
+            <h4>M.A.M College of Engineering and Technology, Trichy</h4>
+            <ul>
+              <li>CGPA: 7.85 — Computer Science Engineering</li>
+              <li>Finalist at IIT Research Park for "Banana Peeler" project</li>
+              <li>Project "F2C Smart Platform" awarded ₹10,000 at Niral Thiruvizha</li>
+              <li>Paper presented: "Speech Recognition System" at Kongunadu College</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>DSA</span><span>DBMS</span><span>OOP</span><span>Networking</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item right" data-aos="fade-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <span class="timeline-type education">Education</span>
+              <span class="timeline-date">2020 – 2021</span>
+            </div>
+            <h3>Higher Secondary Certificate</h3>
+            <h4>Sri Vinayaga Matric Higher Secondary School, Dharmapuri</h4>
+            <ul>
+              <li>HSC — Bio Maths stream</li>
+              <li>Scored 85% in board examinations</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Mathematics</span><span>Physics</span><span>Chemistry</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">// 05. contact</span>
+        <h2 class="section-title">Let's Connect</h2>
+        <p class="section-sub">Have an opportunity, project, or just want to say hi? My inbox is always open.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info" data-aos="fade-right">
+          <div class="contact-card">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <span class="contact-label">Email</span>
+              <a href="mailto:jothisasikumar2003@gmail.com" class="contact-value">jothisasikumar2003@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <i class="fas fa-phone"></i>
+            <div>
+              <span class="contact-label">Phone</span>
+              <a href="tel:+917010174800" class="contact-value">+91-70101-74800</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <i class="fab fa-linkedin"></i>
+            <div>
+              <span class="contact-label">LinkedIn</span>
+              <a href="www.linkedin.com/in/jothis" target="_blank" class="contact-value">Jothiswaran S</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <i class="fab fa-github"></i>
+            <div>
+              <span class="contact-label">GitHub</span>
+              <a href="https://github.com/Jothiswaran-2003" target="_blank" class="contact-value">Jothiswaran-Github</a>
+            </div>
+          </div>
+          <div class="contact-availability">
+            <div class="avail-dot"></div>
+            <span>Currently available for full-time roles &amp; internships</span>
+          </div>
+        </div>
+        <div class="contact-form-wrap" data-aos="fade-left">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="fname">Full Name</label>
+              <input type="text" id="fname" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="femail">Email Address</label>
+              <input type="email" id="femail" placeholder="your@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="fsubject">Subject</label>
+              <input type="text" id="fsubject" placeholder="Job Opportunity / Project Inquiry" />
+            </div>
+            <div class="form-group">
+              <label for="fmessage">Message</label>
+              <textarea id="fmessage" rows="5" placeholder="Write your message here..." required></textarea>
+            </div>
+            <button type="submit" class="btn-submit">
+              <span>Send Message</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+            <div class="form-success" id="formSuccess">
+              <i class="fas fa-check-circle"></i> Message sent successfully! I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-glow"></div>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo"><span class="logo-bracket">&lt;</span>JS<span class="logo-bracket">/&gt;</span></div>
+          <p>Java Full Stack Developer</p>
+        </div>
+        <div class="footer-links">
+          <a href="#hero">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-socials">
+          <a href="www.linkedin.com/in/jothis" target="_blank" class="fsocial"><i class="fab fa-linkedin"></i></a>
+          <a href="https://github.com/Jothiswaran-2003" target="_blank" class="fsocial"><i class="fab fa-github"></i></a>
+          <a href="mailto:jothisasikumar2003@gmail.com" class="fsocial"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Designed &amp; Developed with <span class="heart">♥</span> by <strong>Jothiswaran S</strong></span>
+        <span class="footer-year">© 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-top" id="backTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
